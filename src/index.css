@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@100;200;300;400;500;600;700&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+ @theme {
+  --color-background: #F7F5F0;
+  --color-paragraph: #1C2420;
+  --color-primary-mark: #204632;
+  --color-cta: #FF7A1A;
+  --color-cards: #ECE3D2;
+  --color-borders: #B8C4B0;
+  --color-tangerine: #FF7A1A;
+  --color-sage: #B8C4B0;
+ }
+
+body {
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+  background-color: #F7F5F0;
+}
+
+ h1, h2, h3 {
+  font-family: "Tajawal", sans-serif;
+ }
