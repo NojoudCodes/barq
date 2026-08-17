@@ -12,7 +12,7 @@ export default function Hero() {
           className="w-150"
         />
         <div className="w-full">
-          <div className="badge bg-cards p-5 mb-7 rounded-full">
+          <div className="badge bg-cards text-primary-mark p-5 mb-7 rounded-full">
             <BsLightningCharge size={20} />
             توصيل سريع لكل شي تحتاجه
           </div>

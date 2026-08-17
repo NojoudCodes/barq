@@ -2,11 +2,11 @@ import { FaStar } from "react-icons/fa";
 
 export default function RestaurantCard({ icon: Icon, title, desc, rating, time }) {
   return (
-   <div className="card bg-base-100 w-72 shadow-sm">
+   <div className="card bg-base-100 w-72 shadow-lg">
     <figure>
       <div className="bg-green-900 h-40 w-100"></div>
     </figure>
-    <div className="card-body">
+    <div className="card-body bg-cards">
       <h2 className="font-extrabold text-xl">{title}</h2>
       <p className="text-paragraph mb-2">{desc}</p>
       <div className="card-actions justify-between">
