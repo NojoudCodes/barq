@@ -1,11 +1,7 @@
-
-
 export default function OurOffers() {
   return (
     <section className="bg-background py-12 sm:py-16 lg:py-20">
       <div className="mx-auto flex max-w-6xl flex-col gap-10 px-4 sm:px-6 lg:flex-row-reverse lg:items-center lg:gap-16 lg:px-8">
-        
-        {/* Text */}
         <div className="w-full text-right lg:w-2/5">
           <div>
             <span className="mb-4 inline-flex rounded-full bg-sage/25 px-4 py-2 text-sm font-bold text-primary-mark sm:py-3">
@@ -21,15 +17,11 @@ export default function OurOffers() {
             </p>
           </div>
         </div>
-
-        {/* Cards */}
         <div className="grid w-full grid-cols-2 gap-3 sm:gap-4 lg:w-3/5">
-          
           <div>
             <div className="card min-h-36 cursor-pointer border border-cta/15 bg-[#FFF0E5] text-primary-mark shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-lg sm:min-h-40">
               <div className="card-body justify-between p-4 sm:p-6">
                 <div className="flex size-10 items-center justify-center rounded-2xl bg-[#FFD9BE] text-cta sm:size-12">
-                  {/* SVG */}
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     width="24"
@@ -54,7 +46,6 @@ export default function OurOffers() {
               </div>
             </div>
           </div>
-
           <div>
             <div className="card min-h-36 cursor-pointer border border-sage/30 bg-[#EEF2EC] text-primary-mark shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-lg sm:min-h-40">
               <div className="card-body justify-between p-4 sm:p-6">
@@ -82,7 +73,6 @@ export default function OurOffers() {
               </div>
             </div>
           </div>
-
           <div>
             <div className="card min-h-36 cursor-pointer border border-sage/25 bg-[#F0F4EE] text-primary-mark shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-lg sm:min-h-40">
               <div className="card-body justify-between p-4 sm:p-6">
@@ -109,7 +99,6 @@ export default function OurOffers() {
               </div>
             </div>
           </div>
-
           <div>
             <div className="card min-h-36 cursor-pointer border border-cta/15 bg-[#FFF2E8] text-primary-mark shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-lg sm:min-h-40">
               <div className="card-body justify-between p-4 sm:p-6">
@@ -138,7 +127,6 @@ export default function OurOffers() {
               </div>
             </div>
           </div>
-
         </div>
       </div>
     </section>
