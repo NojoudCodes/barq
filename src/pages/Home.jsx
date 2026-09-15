@@ -1,6 +1,6 @@
 import Hero from "../components/layout/Hero";
 import Howitworks from "../components/sections/Howitworks";
-import Restaurants from "../components/sections/restaurants";
+import Restaurants from "../components/sections/Restaurants";
 import OurOffers from "../components/sections/OurOffers";
 import DownloadApp from "../components/sections/DownloadApp";
 import Cta from "../components/sections/Cta";
