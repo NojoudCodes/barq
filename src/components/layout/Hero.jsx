@@ -1,6 +1,7 @@
 import { BsLightningCharge } from "react-icons/bs";
 import TangerineButton from "../../components/ui/TangerineButton";
 import app from '../../assets/images/app.png';
+import Button from "../ui/Button";
 
 export default function Hero() {
   return (
@@ -28,14 +29,13 @@ export default function Hero() {
           </p>
           <div className="flex gap-5">
             <TangerineButton
+              href="#downloadapp"
               text='حمل التطبيق الآن'
             />
-            <button
-              className="hover:bg-black hover:text-white border py-3 px-6 rounded-full font-semibold 
-              text-[15px] cursor-pointer"
-            >
-                شوف كيف يعمل
-            </button>
+            <Button
+              href="#howitworks"
+              text=" شوف كيف يعمل"
+            />
           </div>
         </div>
       </div>

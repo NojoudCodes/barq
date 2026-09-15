@@ -1,6 +1,23 @@
 import TangerineButton from "../ui/TangerineButton";
 
-export default function Header() {
+export default function Navbar() {
+  const links = [
+    {
+      id: 1,
+      linkLabel: " كيف يعمل",
+      path: "#howitworks"
+    },
+    {
+      id: 2,
+      linkLabel: "المطاعم",
+      path: "#restaurants"
+    },
+    {
+      id: 3,
+      linkLabel: "حمل التطبيق",
+      path: "#downloadapp"
+    }
+  ]
   return (
     <nav className="navbar bg-background px-10">
       <div className="navbar-start">
@@ -11,35 +28,28 @@ export default function Header() {
           <ul
             tabIndex="-1"
             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-            <li>
-              <a>كيف يعمل</a>
-            </li>
-            <li>
-              <a>المطاعم</a>
-            </li>
-            <li>
-              <a>حمل التطبيق</a>
-            </li>
+              {links.map(link => (
+              <li key={link.id}>
+                <a href={link.path}>{link.linkLabel}</a>
+              </li>
+              ))}
           </ul>
         </div>
         <a className="btn btn-ghost text-xl text-primary-mark">برق</a>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">
-          <li>
-            <a>كيف يعمل</a>
-          </li>
-          <li>
-            <a>المطاعم</a>
-          </li>
-          <li>
-            <a>حمل التطبيق</a>
-          </li>
+          {links.map(link => (
+              <li key={link.id}>
+                <a href={link.path}>{link.linkLabel}</a>
+              </li>
+            ))}
         </ul>
       </div>
       <div className="navbar-end">
         <TangerineButton 
-          text='اطلب الآن'
+          href="#downloadapp"
+          text="اطلب الآن"
         />
       </div>
     </nav>
